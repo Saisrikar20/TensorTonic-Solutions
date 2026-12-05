@@ -1,14 +1,25 @@
 # TensorTonic Solutions
 
-Welcome to my TensorTonic solutions repository!
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-from--scratch-013243?logo=numpy&logoColor=white)
+![TensorTonic](https://img.shields.io/badge/TensorTonic-Verified-brightgreen)
 
-Here you'll find my solutions to various machine learning and deep learning problems from [TensorTonic](https://tensortonic.com).
+Personal solutions to machine learning and deep learning problems from [TensorTonic](https://tensortonic.com) — implementing core ML algorithms from scratch.
 
-## What is TensorTonic?
+---
 
-TensorTonic is a platform where you can implement core algorithms of Machine Learning from scratch.
+## Repository Structure
 
-This repository contains my personal solutions to these problems, automatically synchronized from the platform.
+Each problem lives in its own folder with the problem prompt/README and Python implementation, automatically synchronized from TensorTonic.
+
+```text
+TensorTonic-Solutions/
+├── matrix-transpose/     # Matrix transpose in NumPy
+├── sigmoid-numpy/        # Vectorized sigmoid activation in NumPy
+└── README.md
+```
+
+---
 
 <!-- tensortonic:start -->
 # Sai Srikar's TensorTonic Solutions
